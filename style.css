@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    /* height: 100vh; */
+    padding: 10px 20px;
+    display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+gap: 25px;
+}
+.container input{
+    padding: 10px 30px;
+
+}
+.container form input::placeholder{
+    color:gray;
+    font-size: 20px;
+   
+}
+/* .container form button{
+    border: none;
+    padding: 8px 30px;
+    background-color: blue;
+    color: white;
+    font-size: 20px;
+    border-radius: 4px;
+    cursor: pointer;
+} */
+.container,
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.menu .product{
+    width: 300px;
+}
+.product img{
+ width: 100%;
+ height: 300px;
+}
